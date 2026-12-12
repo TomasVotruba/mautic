@@ -781,7 +781,7 @@ After upgrading, clear the application cache and run `bin/console mautic:plugins
     | `Mautic\ChannelBundle\Event\MessageQueueEvent` | `Mautic\CoreBundle\Event\EntityPostSave` (check `instanceof MessageQueue`) |
     | `Mautic\ChannelBundle\Event\MessageQueueEvent::getMessageQueue()` | `Mautic\CoreBundle\Event\AbstractEntityEvent::getEntity()` |
     | `Mautic\ChannelBundle\Event\MessageQueueEvent::setMessageQueue()` | None; modify the entity in place |
-    | `Mautic\ChannelBundle\ChannelEvents::MESSAGE_QUEUED` | None; it was never dispatched by name |
+    | `Mautic\ChannelBundle\ChannelEvents::MESSAGE_QUEUED` | `Mautic\CoreBundle\Event\EntityPostSave` (check `$event->getEntity() instanceof MessageQueue`) |
 
 ## Changed code
 
