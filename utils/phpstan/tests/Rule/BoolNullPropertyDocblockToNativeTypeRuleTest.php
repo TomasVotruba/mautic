@@ -5,7 +5,6 @@ declare(strict_types=1);
 namespace Utils\PHPStan\Tests\Rule;
 
 use PHPStan\Collectors\Collector;
-use PHPStan\Rules\Rule;
 use PHPStan\Testing\RuleTestCase;
 use PHPStan\Type\FileTypeMapper;
 use Utils\PHPStan\Collector\BoolNullPropertyDocblockCollector;
@@ -16,7 +15,7 @@ use Utils\PHPStan\Rule\BoolNullPropertyDocblockToNativeTypeRule;
  */
 final class BoolNullPropertyDocblockToNativeTypeRuleTest extends RuleTestCase
 {
-    protected function getRule(): Rule
+    protected function getRule(): BoolNullPropertyDocblockToNativeTypeRule
     {
         return new BoolNullPropertyDocblockToNativeTypeRule($this->createReflectionProvider());
     }

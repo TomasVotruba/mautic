@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 namespace Utils\PHPStan\Tests\Rule;
 
-use PHPStan\Rules\Rule;
 use PHPStan\Testing\RuleTestCase;
 use Utils\PHPStan\Rule\NoServiceInMethodParameterRule;
 use Utils\PHPStan\ServiceTypeDetector;
@@ -14,7 +13,7 @@ use Utils\PHPStan\ServiceTypeDetector;
  */
 final class NoServiceInMethodParameterRuleTest extends RuleTestCase
 {
-    protected function getRule(): Rule
+    protected function getRule(): NoServiceInMethodParameterRule
     {
         return new NoServiceInMethodParameterRule(new ServiceTypeDetector($this->createReflectionProvider()));
     }

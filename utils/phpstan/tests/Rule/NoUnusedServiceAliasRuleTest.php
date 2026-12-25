@@ -5,7 +5,6 @@ declare(strict_types=1);
 namespace Utils\PHPStan\Tests\Rule;
 
 use PHPStan\Collectors\Collector;
-use PHPStan\Rules\Rule;
 use PHPStan\Testing\RuleTestCase;
 use Utils\PHPStan\Collector\ServiceAliasCollector;
 use Utils\PHPStan\Collector\ServiceNameUsageCollector;
@@ -17,7 +16,7 @@ use Utils\PHPStan\ServiceNameUsageResolver;
  */
 final class NoUnusedServiceAliasRuleTest extends RuleTestCase
 {
-    protected function getRule(): Rule
+    protected function getRule(): NoUnusedServiceAliasRule
     {
         return new NoUnusedServiceAliasRule(new ServiceNameUsageResolver());
     }

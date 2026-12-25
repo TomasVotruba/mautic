@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 namespace Utils\PHPStan\Tests\Rule;
 
-use PHPStan\Rules\Rule;
 use PHPStan\Testing\RuleTestCase;
 use Utils\PHPStan\Rule\NullableObjectPropertyMustHaveNativeTypeRule;
 
@@ -13,7 +12,7 @@ use Utils\PHPStan\Rule\NullableObjectPropertyMustHaveNativeTypeRule;
  */
 final class NullableObjectPropertyMustHaveNativeTypeRuleTest extends RuleTestCase
 {
-    protected function getRule(): Rule
+    protected function getRule(): NullableObjectPropertyMustHaveNativeTypeRule
     {
         return new NullableObjectPropertyMustHaveNativeTypeRule();
     }

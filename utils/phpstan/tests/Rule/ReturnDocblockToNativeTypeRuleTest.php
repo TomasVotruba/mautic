@@ -5,7 +5,6 @@ declare(strict_types=1);
 namespace Utils\PHPStan\Tests\Rule;
 
 use PHPStan\Collectors\Collector;
-use PHPStan\Rules\Rule;
 use PHPStan\Testing\RuleTestCase;
 use Utils\PHPStan\Collector\ReturnObjectDocblockCollector;
 use Utils\PHPStan\Rule\ReturnDocblockToNativeTypeRule;
@@ -15,7 +14,7 @@ use Utils\PHPStan\Rule\ReturnDocblockToNativeTypeRule;
  */
 final class ReturnDocblockToNativeTypeRuleTest extends RuleTestCase
 {
-    protected function getRule(): Rule
+    protected function getRule(): ReturnDocblockToNativeTypeRule
     {
         return new ReturnDocblockToNativeTypeRule($this->createReflectionProvider());
     }

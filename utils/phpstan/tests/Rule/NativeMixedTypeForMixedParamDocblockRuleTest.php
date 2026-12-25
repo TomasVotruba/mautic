@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 namespace Utils\PHPStan\Tests\Rule;
 
-use PHPStan\Rules\Rule;
 use PHPStan\Testing\RuleTestCase;
 use PHPStan\Type\FileTypeMapper;
 use Utils\PHPStan\Rule\NativeMixedTypeForMixedParamDocblockRule;
@@ -14,7 +13,7 @@ use Utils\PHPStan\Rule\NativeMixedTypeForMixedParamDocblockRule;
  */
 final class NativeMixedTypeForMixedParamDocblockRuleTest extends RuleTestCase
 {
-    protected function getRule(): Rule
+    protected function getRule(): NativeMixedTypeForMixedParamDocblockRule
     {
         return new NativeMixedTypeForMixedParamDocblockRule(
             self::getContainer()->getByType(FileTypeMapper::class)

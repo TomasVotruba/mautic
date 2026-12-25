@@ -5,7 +5,6 @@ declare(strict_types=1);
 namespace Utils\PHPStan\Tests\Rule;
 
 use PHPStan\Collectors\Collector;
-use PHPStan\Rules\Rule;
 use PHPStan\Testing\RuleTestCase;
 use Utils\PHPStan\Collector\ClassNameServiceAliasCollector;
 use Utils\PHPStan\Collector\ServiceDefinitionFetchCollector;
@@ -17,7 +16,7 @@ use Utils\PHPStan\Rule\NoClassNameServiceAliasRule;
  */
 final class NoClassNameServiceAliasRuleTest extends RuleTestCase
 {
-    protected function getRule(): Rule
+    protected function getRule(): NoClassNameServiceAliasRule
     {
         return new NoClassNameServiceAliasRule();
     }

@@ -11,7 +11,6 @@ use PHPStan\Analyser\Scope;
 use PHPStan\Reflection\MethodReflection;
 use PHPStan\Type\DynamicMethodReturnTypeExtension;
 use PHPStan\Type\ObjectType;
-use PHPStan\Type\Type;
 
 /**
  * Connection::createQueryBuilder() returns Mautic's query builder, not DBAL's.
@@ -33,7 +32,7 @@ final class ConnectionQueryBuilderReturnTypeExtension implements DynamicMethodRe
         return 'createQueryBuilder' === $methodReflection->getName();
     }
 
-    public function getTypeFromMethodCall(MethodReflection $methodReflection, MethodCall $methodCall, Scope $scope): Type
+    public function getTypeFromMethodCall(MethodReflection $methodReflection, MethodCall $methodCall, Scope $scope): ObjectType
     {
         return new ObjectType(QueryBuilder::class);
     }

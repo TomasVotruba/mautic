@@ -5,7 +5,6 @@ declare(strict_types=1);
 namespace Utils\PHPStan\Tests\Rule;
 
 use PHPStan\Reflection\ReflectionProvider;
-use PHPStan\Rules\Rule;
 use PHPStan\Testing\RuleTestCase;
 use Utils\PHPStan\Rule\NoGetRepositoryWithEntityRule;
 
@@ -14,7 +13,7 @@ use Utils\PHPStan\Rule\NoGetRepositoryWithEntityRule;
  */
 final class NoGetRepositoryWithEntityRuleTest extends RuleTestCase
 {
-    protected function getRule(): Rule
+    protected function getRule(): NoGetRepositoryWithEntityRule
     {
         return new NoGetRepositoryWithEntityRule(
             self::getContainer()->getByType(ReflectionProvider::class)

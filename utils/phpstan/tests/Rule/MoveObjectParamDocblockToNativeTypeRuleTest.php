@@ -5,7 +5,6 @@ declare(strict_types=1);
 namespace Utils\PHPStan\Tests\Rule;
 
 use PHPStan\Collectors\Collector;
-use PHPStan\Rules\Rule;
 use PHPStan\Testing\RuleTestCase;
 use PHPStan\Type\FileTypeMapper;
 use Utils\PHPStan\Collector\ObjectParamDocblockCollector;
@@ -17,7 +16,7 @@ use Utils\PHPStan\ServiceTypeDetector;
  */
 final class MoveObjectParamDocblockToNativeTypeRuleTest extends RuleTestCase
 {
-    protected function getRule(): Rule
+    protected function getRule(): MoveObjectParamDocblockToNativeTypeRule
     {
         return new MoveObjectParamDocblockToNativeTypeRule(
             $this->createReflectionProvider(),

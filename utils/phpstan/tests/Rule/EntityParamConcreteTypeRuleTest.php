@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 namespace Utils\PHPStan\Tests\Rule;
 
-use PHPStan\Rules\Rule;
 use PHPStan\Testing\RuleTestCase;
 use PHPStan\Type\FileTypeMapper;
 use Utils\PHPStan\Rule\EntityParamConcreteTypeRule;
@@ -14,7 +13,7 @@ use Utils\PHPStan\Rule\EntityParamConcreteTypeRule;
  */
 final class EntityParamConcreteTypeRuleTest extends RuleTestCase
 {
-    protected function getRule(): Rule
+    protected function getRule(): EntityParamConcreteTypeRule
     {
         return new EntityParamConcreteTypeRule(
             self::getContainer()->getByType(FileTypeMapper::class)

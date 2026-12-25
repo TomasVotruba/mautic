@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 namespace Utils\PHPStan\Tests\Rule;
 
-use PHPStan\Rules\Rule;
 use PHPStan\Testing\RuleTestCase;
 use Utils\PHPStan\Rule\NoLoadMetadataMethodRule;
 
@@ -15,7 +14,7 @@ final class NoLoadMetadataMethodRuleTest extends RuleTestCase
 {
     private const string ERROR_MESSAGE = 'Static "loadMetadata()" method is not allowed. Map the entity with Doctrine #[ORM\...] attributes instead.';
 
-    protected function getRule(): Rule
+    protected function getRule(): NoLoadMetadataMethodRule
     {
         return new NoLoadMetadataMethodRule();
     }

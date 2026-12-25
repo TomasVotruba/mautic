@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 namespace Utils\PHPStan\Tests\Rule;
 
-use PHPStan\Rules\Rule;
 use PHPStan\Testing\RuleTestCase;
 use Utils\PHPStan\Rule\ExplicitNullableParamTypeRule;
 
@@ -13,7 +12,7 @@ use Utils\PHPStan\Rule\ExplicitNullableParamTypeRule;
  */
 final class ExplicitNullableParamTypeRuleTest extends RuleTestCase
 {
-    protected function getRule(): Rule
+    protected function getRule(): ExplicitNullableParamTypeRule
     {
         return new ExplicitNullableParamTypeRule();
     }

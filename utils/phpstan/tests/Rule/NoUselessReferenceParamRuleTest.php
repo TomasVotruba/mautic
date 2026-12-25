@@ -5,7 +5,6 @@ declare(strict_types=1);
 namespace Utils\PHPStan\Tests\Rule;
 
 use PHPStan\Collectors\Collector;
-use PHPStan\Rules\Rule;
 use PHPStan\Testing\RuleTestCase;
 use Utils\PHPStan\Collector\ByReferenceParamCollector;
 use Utils\PHPStan\Rule\NoUselessReferenceParamRule;
@@ -15,7 +14,7 @@ use Utils\PHPStan\Rule\NoUselessReferenceParamRule;
  */
 final class NoUselessReferenceParamRuleTest extends RuleTestCase
 {
-    protected function getRule(): Rule
+    protected function getRule(): NoUselessReferenceParamRule
     {
         return new NoUselessReferenceParamRule($this->createReflectionProvider());
     }
